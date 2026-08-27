@@ -1,0 +1,32 @@
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Environment & Sensitive Files
+.env
+.env.local
+.env.*.local
+*.log
+
+# Server / Temporary files
+error_log
+access_log
+php_errors.log
+scratch/
+tmp/
+temp/
